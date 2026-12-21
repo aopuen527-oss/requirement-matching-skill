@@ -1,0 +1,226 @@
+{
+  "schema_version": "1.0.0",
+  "snapshot_verified_at": "2026-12-21",
+  "projects": [
+    {
+      "id": "ollama",
+      "name": "Ollama",
+      "url": "https://github.com/ollama/ollama",
+      "type": "application",
+      "summary": "Run and serve open models locally or through Ollama's hosted service.",
+      "capabilities": [
+        "Run supported language models on a local machine",
+        "Provide a local API for applications that use language models"
+      ],
+      "use_cases": [
+        "Prototype a local AI assistant",
+        "Add a local model backend to another application",
+        "Experiment with open models"
+      ],
+      "requirements": [
+        "Installer is available for macOS, Windows, and Linux",
+        "Disk space and hardware needs depend on the selected model"
+      ],
+      "run_instructions_url": "https://docs.ollama.com/quickstart",
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://raw.githubusercontent.com/ollama/ollama/main/LICENSE"
+      },
+      "maintenance": {
+        "status": "active",
+        "last_pushed_at": "2026-12-21T08:58:51Z"
+      },
+      "limitations": [
+        "It provides a model runtime and API, not a complete user-facing assistant or agent product.",
+        "Large models can require substantial disk space and memory."
+      ],
+      "reuse_guidance": "Use it as a local model runtime and connect an application or agent to its API.",
+      "review_status": "verified",
+      "reviewed_at": "2026-12-21",
+      "evidence_urls": [
+        "https://raw.githubusercontent.com/ollama/ollama/main/README.md",
+        "https://raw.githubusercontent.com/ollama/ollama/main/LICENSE",
+        "https://api.github.com/repos/ollama/ollama"
+      ],
+      "tags": ["local-models", "llm", "inference"]
+    },
+    {
+      "id": "microsoft-markitdown",
+      "name": "MarkItDown",
+      "url": "https://github.com/microsoft/markitdown",
+      "type": "script",
+      "summary": "Convert common documents and other files into Markdown for LLM and text-analysis workflows.",
+      "capabilities": [
+        "Convert PDF, Office documents, images, HTML, and other formats to Markdown",
+        "Provide a Python utility that can be used in text-analysis pipelines"
+      ],
+      "use_cases": [
+        "Prepare documents for retrieval or LLM analysis",
+        "Build a document-ingestion script",
+        "Prototype a file-to-text workflow"
+      ],
+      "requirements": [
+        "Python environment for the library and command-line use",
+        "Some image captioning and audio transcription features call web-hosted services"
+      ],
+      "run_instructions_url": "https://github.com/microsoft/markitdown#readme",
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://raw.githubusercontent.com/microsoft/markitdown/main/LICENSE"
+      },
+      "maintenance": {
+        "status": "active",
+        "last_pushed_at": "2026-12-14T08:12:46Z"
+      },
+      "limitations": [
+        "Its output is intended for text analysis and may not preserve visual layout for human-facing document conversion.",
+        "It reads files with the privileges of the current process, so inputs should be controlled in untrusted environments."
+      ],
+      "reuse_guidance": "Install the package or call its Python conversion functions from a document-ingestion workflow.",
+      "review_status": "verified",
+      "reviewed_at": "2026-12-21",
+      "evidence_urls": [
+        "https://raw.githubusercontent.com/microsoft/markitdown/main/README.md",
+        "https://raw.githubusercontent.com/microsoft/markitdown/main/LICENSE",
+        "https://api.github.com/repos/microsoft/markitdown"
+      ],
+      "tags": ["document-processing", "markdown", "python", "rag"]
+    },
+    {
+      "id": "openhands-agent-canvas",
+      "name": "OpenHands Agent Canvas",
+      "url": "https://github.com/OpenHands/OpenHands",
+      "type": "agent",
+      "summary": "A self-hosted developer control center for coding agents and automations.",
+      "capabilities": [
+        "Run and manage coding-agent conversations",
+        "Connect local, remote, or cloud agent backends",
+        "Automate development workflows"
+      ],
+      "use_cases": [
+        "Build a self-hosted coding-agent workspace",
+        "Coordinate coding agents and recurring engineering tasks",
+        "Prototype agent workflows that work on software projects"
+      ],
+      "requirements": [
+        "The documented local quickstart requires Node.js 24 or later and uv",
+        "Docker is required for the sandboxed installation option",
+        "An agent backend and model access are needed for agent work"
+      ],
+      "run_instructions_url": "https://github.com/OpenHands/OpenHands#quickstart",
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://raw.githubusercontent.com/OpenHands/OpenHands/main/LICENSE"
+      },
+      "maintenance": {
+        "status": "active",
+        "last_pushed_at": "2026-12-21T09:20:39Z"
+      },
+      "limitations": [
+        "It is a developer-focused agent control center and may be too broad for a small single-purpose application.",
+        "The documented no-sandbox option runs the agent server with access to the host filesystem."
+      ],
+      "reuse_guidance": "Use the full workspace when the goal is a self-hosted coding-agent environment; inspect its sandboxing and backend requirements before adapting it.",
+      "review_status": "verified",
+      "reviewed_at": "2026-12-21",
+      "evidence_urls": [
+        "https://raw.githubusercontent.com/OpenHands/OpenHands/main/README.md",
+        "https://raw.githubusercontent.com/OpenHands/OpenHands/main/LICENSE",
+        "https://api.github.com/repos/OpenHands/OpenHands"
+      ],
+      "tags": ["coding-agent", "self-hosted", "automation"]
+    },
+    {
+      "id": "browser-use",
+      "name": "browser-use",
+      "url": "https://github.com/browser-use/browser-use",
+      "type": "agent",
+      "summary": "An open-source browser-use agent and Python library, with CLI and MCP server modes.",
+      "capabilities": [
+        "Automate browser tasks through an agent",
+        "Use browser automation from Python",
+        "Expose browser execution through an MCP server"
+      ],
+      "use_cases": [
+        "Prototype an agent that completes browser-based tasks",
+        "Add browser automation to a Python agent",
+        "Connect browser execution to an MCP client"
+      ],
+      "requirements": [
+        "The Python library quickstart requires Python 3.11 or newer",
+        "The documented library quickstart uses a Browser Use Cloud API key",
+        "The CLI quickstart uses uv and a compatible browser connection"
+      ],
+      "run_instructions_url": "https://github.com/browser-use/browser-use#quickstart",
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://raw.githubusercontent.com/browser-use/browser-use/main/LICENSE"
+      },
+      "maintenance": {
+        "status": "active",
+        "last_pushed_at": "2026-12-16T19:51:26Z"
+      },
+      "limitations": [
+        "The Python library quickstart depends on a hosted Browser Use Cloud credential.",
+        "The project moves quickly and its README advises pinning versions and reviewing upgrades."
+      ],
+      "reuse_guidance": "Use the Python library, CLI, or MCP mode when browser interaction is a central capability; verify the current model and browser credential requirements first.",
+      "review_status": "verified",
+      "reviewed_at": "2026-12-21",
+      "evidence_urls": [
+        "https://raw.githubusercontent.com/browser-use/browser-use/main/README.md",
+        "https://raw.githubusercontent.com/browser-use/browser-use/main/LICENSE",
+        "https://api.github.com/repos/browser-use/browser-use"
+      ],
+      "tags": ["browser-automation", "agent", "python", "mcp"]
+    },
+    {
+      "id": "microsoft-playwright-mcp",
+      "name": "Playwright MCP",
+      "url": "https://github.com/microsoft/playwright-mcp",
+      "type": "mcp",
+      "summary": "An MCP server that lets language models automate browsers using Playwright and accessibility snapshots.",
+      "capabilities": [
+        "Expose browser automation tools to MCP clients",
+        "Read and interact with web pages through structured accessibility data",
+        "Support exploratory browser automation and persistent agent workflows"
+      ],
+      "use_cases": [
+        "Add browser control to an MCP-compatible agent",
+        "Prototype web research or browser-based workflows",
+        "Build exploratory browser automation using page structure"
+      ],
+      "requirements": [
+        "Node.js 20 or newer",
+        "An MCP-compatible client"
+      ],
+      "run_instructions_url": "https://github.com/microsoft/playwright-mcp#readme",
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0",
+        "url": "https://raw.githubusercontent.com/microsoft/playwright-mcp/main/LICENSE"
+      },
+      "maintenance": {
+        "status": "active",
+        "last_pushed_at": "2026-12-21T09:27:21Z"
+      },
+      "limitations": [
+        "It supplies browser automation tools, not a complete AI product or browser agent.",
+        "The README notes that coding agents may prefer the Playwright CLI and skill workflow for some tasks."
+      ],
+      "reuse_guidance": "Connect it to an MCP-compatible client when structured browser interaction is required; compare the CLI and skill option when building coding-agent workflows.",
+      "review_status": "verified",
+      "reviewed_at": "2026-12-21",
+      "evidence_urls": [
+        "https://raw.githubusercontent.com/microsoft/playwright-mcp/main/README.md",
+        "https://raw.githubusercontent.com/microsoft/playwright-mcp/main/LICENSE",
+        "https://api.github.com/repos/microsoft/playwright-mcp"
+      ],
+      "tags": ["mcp", "browser-automation", "playwright"]
+    }
+  ]
+}
